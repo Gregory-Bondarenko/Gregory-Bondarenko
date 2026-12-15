@@ -25,10 +25,10 @@
 |---|---|---|
 | [Educational-projects](https://github.com/Gregory-Bondarenko/Educational-projects) | Сборник учебных проектов: лабораторные, практические, курсовые и т. д. | Постоянно пополняется |
 | [gregory-bondarenko.github.io](https://github.com/Gregory-Bondarenko/gregory-bondarenko.github.io) | Сайт-визитка: [gregory-bondarenko.ru](https://gregory-bondarenko.ru) | Постоянно пополняется |
-| [archivarius](https://github.com/Gregory-Bondarenko/archivarius) | Локальный поиск по документам и ответы на вопросы со ссылками на источники (RAG, Ollama) | В разработке |
-| [cities-never-sleep](https://github.com/Gregory-Bondarenko/cities-never-sleep) | Как менялись ночная освещённость городов России по снимкам VIIRS и численность населения в 2012–2024 годах | В разработке |
+| [archivarius](https://github.com/Gregory-Bondarenko/archivarius) | Локальный поиск по документам и ответы на вопросы со ссылками на источники (RAG, Ollama) | Завершён |
+| [cities-never-sleep](https://github.com/Gregory-Bondarenko/cities-never-sleep) | Как менялись ночная освещённость городов России по снимкам VIIRS и численность населения в 2012–2024 годах | На паузе |
 | [rosatom-case-lab](https://github.com/Gregory-Bondarenko/rosatom-case-lab) | Кейс-лаборатория по ML в рамках ИТ КоР от Росатома | Завершён |
 | [tablebench](https://github.com/Gregory-Bondarenko/tablebench) | Исследование инструментов обработки табличных данных: pandas, Polars, DuckDB и PySpark | Завершён |
 | [changellenge-cup_it-mts](https://github.com/Gregory-Bondarenko/changellenge-cup_it-mts) | Кейс финала Changellenge Cup IT 2026 | Завершён |
 | [alfa-hack-2026](https://github.com/Gregory-Bondarenko/alfa-hack-2026) | Умный кредитный кабинет предпринимателя для хакатона «Альфа Будущее» | Завершён |
-| [gardemarines.github.io](https://github.com/Gregory-Bondarenko/gardemarines.github.io) | Сайт игрового флота «Гардемарины» с результатами турниров, составом флота и калькулятором Winter Cup 27 | Постоянно пополняется |
+| [gardemarines.github.io](https://github.com/Gregory-Bondarenko/gardemarines.github.io) | Сайт игрового флота «Гардемарины» с результатами турниров, составом флота и калькулятором Winter Cup 27 | Завершён |
