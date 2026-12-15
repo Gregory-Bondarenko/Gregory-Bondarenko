@@ -28,4 +28,5 @@
 | [rosatom-case-lab](https://github.com/Gregory-Bondarenko/rosatom-case-lab) | Кейс-лаборатория по ML в рамках ИТ КоР от Росатома | Завершён |
 | [tablebench](https://github.com/Gregory-Bondarenko/tablebench) | Исследование инструментов обработки табличных данных: pandas, Polars, DuckDB и PySpark | Завершён |
 | [changellenge-cup_it-mts](https://github.com/Gregory-Bondarenko/changellenge-cup_it-mts) | Кейс финала Changellenge Cup IT 2026 | Завершён |
+| [alfa-hack-2026](https://github.com/Gregory-Bondarenko/alfa-hack-2026) | Умный кредитный кабинет предпринимателя для хакатона «Альфа Будущее» | Завершён |
 | [gardemarines.github.io](https://github.com/Gregory-Bondarenko/gardemarines.github.io) | Сайт-презентация результатов кибер-турнира WOWL | Завершён |
