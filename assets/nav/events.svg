@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="124" viewBox="0 0 42 124">
+  <title>Чемпионаты и хакатоны</title>
+  <rect width="42" height="124" rx="8" fill="#9cd1ff"/>
+  <g transform="translate(21 62) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#162435">
+    <text y="-3">Чемпионаты</text>
+    <text y="13">и хакатоны</text>
+  </g>
+</svg>

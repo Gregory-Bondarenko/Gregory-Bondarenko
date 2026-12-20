@@ -22,10 +22,10 @@
 ### Навигация
 
 <table>
-  <thead><tr><th>Репозиторий</th><th>О чём</th><th>Статус</th></tr></thead>
+  <thead><tr><th></th><th>Репозиторий</th><th>О чём</th><th>Статус</th></tr></thead>
   <tbody>
-    <tr><th colspan="3" align="center"><strong><em>Чемпионаты и хакатоны</em></strong></th></tr>
     <tr>
+      <th rowspan="2" align="center"><img src="https://raw.githubusercontent.com/Gregory-Bondarenko/Gregory-Bondarenko/main/assets/nav/events.svg" width="42" height="124" alt="Чемпионаты и хакатоны" /></th>
       <td><a href="https://github.com/Gregory-Bondarenko/changellenge-cup_it-mts">changellenge-cup_it-mts</a></td>
       <td>Планирование сети базовых станций МТС по геоданным, 4-е место в финале Cup IT</td>
       <td>Завершён</td>
@@ -35,8 +35,8 @@
       <td>Кредитный кабинет предпринимателя для хакатона «Альфа-Будущее»</td>
       <td>Завершён</td>
     </tr>
-    <tr><th colspan="3" align="center"><strong><em>Исследования</em></strong></th></tr>
     <tr>
+      <th rowspan="2" align="center"><img src="https://raw.githubusercontent.com/Gregory-Bondarenko/Gregory-Bondarenko/main/assets/nav/research.svg" width="42" height="124" alt="Исследования" /></th>
       <td><a href="https://github.com/Gregory-Bondarenko/tablebench">tablebench</a></td>
       <td>Сравнение скорости и потребления памяти при обработке табличных данных</td>
       <td>Завершён</td>
@@ -46,8 +46,8 @@
       <td>Ночная освещённость и численность населения городов России в 2012–2024 годах</td>
       <td>На паузе</td>
     </tr>
-    <tr><th colspan="3" align="center"><strong><em>Учебные и пет-проекты</em></strong></th></tr>
     <tr>
+      <th rowspan="3" align="center"><img src="https://raw.githubusercontent.com/Gregory-Bondarenko/Gregory-Bondarenko/main/assets/nav/projects.svg" width="42" height="124" alt="Учебные и пет-проекты" /></th>
       <td><a href="https://github.com/Gregory-Bondarenko/rosatom-case-lab">rosatom-case-lab</a></td>
       <td>ML-проект кейс-лаборатории ИТ КоР Росатома</td>
       <td>Завершён</td>
@@ -62,8 +62,8 @@
       <td>Поиск по локальным документам и ответы со ссылками на источники (RAG, Ollama)</td>
       <td>Завершён</td>
     </tr>
-    <tr><th colspan="3" align="center"><strong><em>Сайты</em></strong></th></tr>
     <tr>
+      <th rowspan="2" align="center"><img src="https://raw.githubusercontent.com/Gregory-Bondarenko/Gregory-Bondarenko/main/assets/nav/sites.svg" width="42" height="124" alt="Сайты" /></th>
       <td><a href="https://github.com/Gregory-Bondarenko/gregory-bondarenko.github.io">gregory-bondarenko.github.io</a></td>
       <td>Сайт-визитка <a href="https://gregory-bondarenko.ru">gregory-bondarenko.ru</a></td>
       <td>Постоянно пополняется</td>
