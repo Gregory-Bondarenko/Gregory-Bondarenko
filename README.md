@@ -51,6 +51,19 @@
   </tbody>
   <tbody>
     <tr>
+      <th rowspan="2" align="center">Сайты</th>
+      <td><a href="https://github.com/Gregory-Bondarenko/gregory-bondarenko.github.io">gregory-bondarenko.github.io</a></td>
+      <td>Сайт-визитка <a href="https://gregory-bondarenko.ru">gregory-bondarenko.ru</a></td>
+      <td>Постоянно пополняется</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/gardemarines.github.io">gardemarines.github.io</a></td>
+      <td>Сайт флота «Гардемарины» с результатами турниров и калькулятором Winter Cup 27</td>
+      <td>Завершён</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
       <th rowspan="3" align="center">Учебные и пет-проекты</th>
       <td><a href="https://github.com/Gregory-Bondarenko/rosatom-case-lab">rosatom-case-lab</a></td>
       <td>ML-проект кейс-лаборатории ИТ КоР Росатома</td>
@@ -64,19 +77,6 @@
     <tr>
       <td><a href="https://github.com/Gregory-Bondarenko/archivarius">archivarius</a></td>
       <td>Поиск по локальным документам и ответы со ссылками на источники (RAG, Ollama)</td>
-      <td>Завершён</td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr>
-      <th rowspan="2" align="center">Сайты</th>
-      <td><a href="https://github.com/Gregory-Bondarenko/gregory-bondarenko.github.io">gregory-bondarenko.github.io</a></td>
-      <td>Сайт-визитка <a href="https://gregory-bondarenko.ru">gregory-bondarenko.ru</a></td>
-      <td>Постоянно пополняется</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Gregory-Bondarenko/gardemarines.github.io">gardemarines.github.io</a></td>
-      <td>Сайт флота «Гардемарины» с результатами турниров и калькулятором Winter Cup 27</td>
       <td>Завершён</td>
     </tr>
   </tbody>
