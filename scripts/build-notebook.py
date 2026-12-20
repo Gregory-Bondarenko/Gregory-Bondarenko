@@ -1,5 +1,10 @@
 """Карточка в виде ячеек Jupyter с выводом DataFrame для профиля GitHub."""
 from html import escape
+import json
+from pathlib import Path
+
+about = json.loads(Path("about.json").read_text(encoding="utf-8"))
+experience = json.loads(Path("experience.json").read_text(encoding="utf-8"))
 
 W = 820
 PAD = 16
@@ -32,14 +37,7 @@ CELLS = [
         "cols": [("", 240), ("Значение", 0)],
         "head2": ["Ключ", ""],
         # порядок строк как в about.json
-        "rows": [
-            ["Образование.Бакалавриат", "РАНХиГС'27 - Прикладная информатика"],
-            ["Образование.Магистратура", "-"],
-            ["Профиль", "Data Analytics, Data Science"],
-            ["Страна", "Россия"],
-            ["Город", "Москва"],
-            ["Языки", "Русский, English (B1-B2), Türkçe (A1)"],
-        ],
+        "rows": list(about.items()),
     },
     {
         "code": [
@@ -51,14 +49,9 @@ CELLS = [
         "cols": [("", 128), ("", 66), ("Описание", 0)],
         "head2": ["Тип", "Год", ""],
         "rows": [
-            ["Работа", "2026", "МТС Web Services, аналитик данных в команде ML DSP"],
-            ["", "2025", "Tomoru, аналитик в стартапе по разработке NLP-моделей"],
-            ["Школы", "2026", "Кейс-Лаб ИТ КоР, Росатом"],
-            ["", "2025", "Школа аналитики DWH, IT-холдинг Т1"],
-            ["Хакатоны", "2026", "Финалист Changellenge Cup IT"],
-            ["", "2026", "Участник Нефтекод от ИТМО & Газпром"],
-            ["", "2026", "Участник Градиент роста от ВШЭ & X5 Tech"],
-            ["", "2026", "Участник Альфа-Будущее от Альфа-Банка"],
+            [row["Тип"] if not i or row["Тип"] != experience[i-1]["Тип"] else "",
+             str(row["Год"]), row["Описание"]]
+            for i, row in enumerate(experience)
         ],
     },
 ]
