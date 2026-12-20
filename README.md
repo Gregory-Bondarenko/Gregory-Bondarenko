@@ -21,18 +21,57 @@
 
 ### Навигация
 
-| Репозиторий | О чём | Статус |
-|---|---|---|
-| **Чемпионаты и хакатоны** | | |
-| [changellenge-cup_it-mts](https://github.com/Gregory-Bondarenko/changellenge-cup_it-mts) | Планирование сети базовых станций МТС по геоданным, 4-е место в финале Cup IT | Завершён |
-| [alfa-hack-2026](https://github.com/Gregory-Bondarenko/alfa-hack-2026) | Кредитный кабинет предпринимателя для хакатона «Альфа-Будущее» | Завершён |
-| **Исследования** | | |
-| [tablebench](https://github.com/Gregory-Bondarenko/tablebench) | Сравнение скорости и потребления памяти при обработке табличных данных | Завершён |
-| [cities-never-sleep](https://github.com/Gregory-Bondarenko/cities-never-sleep) | Ночная освещённость и численность населения городов России в 2012–2024 годах | На паузе |
-| **Учебные проекты** | | |
-| [rosatom-case-lab](https://github.com/Gregory-Bondarenko/rosatom-case-lab) | ML-проект кейс-лаборатории ИТ КоР Росатома | Завершён |
-| [Educational-projects](https://github.com/Gregory-Bondarenko/Educational-projects) | Лабораторные, практические и курсовые работы | Постоянно пополняется |
-| **Пет-проекты** | | |
-| [archivarius](https://github.com/Gregory-Bondarenko/archivarius) | Поиск по локальным документам и ответы со ссылками на источники (RAG, Ollama) | Завершён |
-| [gregory-bondarenko.github.io](https://github.com/Gregory-Bondarenko/gregory-bondarenko.github.io) | Сайт-визитка [gregory-bondarenko.ru](https://gregory-bondarenko.ru) | Постоянно пополняется |
-| [gardemarines.github.io](https://github.com/Gregory-Bondarenko/gardemarines.github.io) | Сайт флота «Гардемарины» с результатами турниров и калькулятором Winter Cup 27 | Завершён |
+<table>
+  <thead><tr><th>Репозиторий</th><th>О чём</th><th>Статус</th></tr></thead>
+  <tbody>
+    <tr><th colspan="3" align="center"><strong><em>Чемпионаты и хакатоны</em></strong></th></tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/changellenge-cup_it-mts">changellenge-cup_it-mts</a></td>
+      <td>Планирование сети базовых станций МТС по геоданным, 4-е место в финале Cup IT</td>
+      <td>Завершён</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/alfa-hack-2026">alfa-hack-2026</a></td>
+      <td>Кредитный кабинет предпринимателя для хакатона «Альфа-Будущее»</td>
+      <td>Завершён</td>
+    </tr>
+    <tr><th colspan="3" align="center"><strong><em>Исследования</em></strong></th></tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/tablebench">tablebench</a></td>
+      <td>Сравнение скорости и потребления памяти при обработке табличных данных</td>
+      <td>Завершён</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/cities-never-sleep">cities-never-sleep</a></td>
+      <td>Ночная освещённость и численность населения городов России в 2012–2024 годах</td>
+      <td>На паузе</td>
+    </tr>
+    <tr><th colspan="3" align="center"><strong><em>Учебные и пет-проекты</em></strong></th></tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/rosatom-case-lab">rosatom-case-lab</a></td>
+      <td>ML-проект кейс-лаборатории ИТ КоР Росатома</td>
+      <td>Завершён</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/Educational-projects">Educational-projects</a></td>
+      <td>Лабораторные, практические и курсовые работы</td>
+      <td>Постоянно пополняется</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/archivarius">archivarius</a></td>
+      <td>Поиск по локальным документам и ответы со ссылками на источники (RAG, Ollama)</td>
+      <td>Завершён</td>
+    </tr>
+    <tr><th colspan="3" align="center"><strong><em>Сайты</em></strong></th></tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/gregory-bondarenko.github.io">gregory-bondarenko.github.io</a></td>
+      <td>Сайт-визитка <a href="https://gregory-bondarenko.ru">gregory-bondarenko.ru</a></td>
+      <td>Постоянно пополняется</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Gregory-Bondarenko/gardemarines.github.io">gardemarines.github.io</a></td>
+      <td>Сайт флота «Гардемарины» с результатами турниров и калькулятором Winter Cup 27</td>
+      <td>Завершён</td>
+    </tr>
+  </tbody>
+</table>
