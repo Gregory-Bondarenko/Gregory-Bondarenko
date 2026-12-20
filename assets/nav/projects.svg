@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="42" height="124" viewBox="0 0 42 124">
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="62" viewBox="0 0 148 62">
   <title>Учебные и пет-проекты</title>
-  <rect width="42" height="124" rx="8" fill="#dac6ff"/>
-  <g transform="translate(21 62) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#162435">
-    <text y="-3">Учебные и</text>
-    <text y="13">пет-проекты</text>
+  <rect width="148" height="62" rx="8" fill="#dac6ff"/>
+  <g transform="translate(74 31)" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#101828">
+    <text y="-5">Учебные и</text>
+    <text y="16">пет-проекты</text>
   </g>
 </svg>
